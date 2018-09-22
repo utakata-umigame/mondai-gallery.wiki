@@ -1,4 +1,5 @@
 # mondai-gallery
+https://mondai-gallery.herokuapp.com/
 ## mondai-galleryとは何か
 水平思考クイズ出題サイトに出題された問題のリンク集を作成、共有するWebアプリです。
 ## 何ができるか
