@@ -9,7 +9,7 @@ https://mondai-gallery.herokuapp.com/
 - サイト別、問題ジャンル別にフィルターを掛けるなど、水平思考クイズに特化した閲覧機能が使えます。
 ## 3. 対象サイト
 利用規約にリンク許可を明記しているサイトが対象です。  
-2018年9月22日現在の対象サイトは以下の通りです。
+2018年9月28日現在の対象サイトは以下の通りです。
 - ラテシン(http://sui-hei.net)
 - Cindy(https://www.cindythink.com)
 - Openウミガメ R鯖(http://openumigame.sakura.ne.jp/openumi/readme/index)
