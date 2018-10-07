@@ -8,11 +8,13 @@ https://mondai-gallery.herokuapp.com/
 - リンクに簡単なコメントを入れられます。
 - サイト別、問題ジャンル別にフィルターを掛けるなど、水平思考クイズに特化した閲覧機能が使えます。
 ## 3. 対象サイト
-利用規約にリンク許可を明記しているサイトが対象です。  
+利用規約にリンク許可を明記しているサイト、およびリンク許可の確認が取れているサイトが対象です。  
 2018年9月28日現在の対象サイトは以下の通りです。
 - ラテシン(http://sui-hei.net)
 - Cindy(https://www.cindythink.com)
-- Openウミガメ R鯖(http://openumigame.sakura.ne.jp/openumi/readme/index)
+- Openウミガメ R鯖(http://openumigame.sakura.ne.jp/openumi/)
+- Openウミガメ らてらて鯖(https://late-late.jp/)
+- らてしんPRO(https://sui-hei-pro.net/)
 ## 4. 利用上の注意
 ### 4.1. 禁止行為
 以下の行為は禁止です。
